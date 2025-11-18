@@ -851,9 +851,9 @@ class PlaylistDetailPage extends StatelessWidget {
                 children: [
                   CircleAvatar(
                     radius: 14,
-                    backgroundImage: (playlist['image'] != null && playlist['image'].toString().startsWith('assets/'))
-                        ? AssetImage(playlist['image']!)
-                        : NetworkImage(playlist['image'] ?? ''),
+                    backgroundImage: Image.asset(
+                      'assets/icons/Kyutify.png',
+                    ).image,
                   ),
                   const SizedBox(width: 8),
                   const Text('You', style: TextStyle(color: Colors.white70)),
